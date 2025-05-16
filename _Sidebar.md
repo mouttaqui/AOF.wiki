@@ -2,7 +2,7 @@
 [Home](https://github.com/mouttaqui/AOF/wiki)  
 [Quick Start](https://github.com/mouttaqui/AOF/wiki/Quick-Start)  
 [Usage Guide and Examples](https://github.com/mouttaqui/AOF/wiki/Usage-Guide-and-Examples)  
-Best Practices  
+[Best Practices](https://github.com/mouttaqui/AOF/wiki/Best-Practices)  
 # Framework Tour
 [Core Principles](https://github.com/mouttaqui/AOF/wiki/Core-Principles)  
 Framework Architecture and Layers  
