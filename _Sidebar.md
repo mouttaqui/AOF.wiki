@@ -1,4 +1,4 @@
-![](https://github.com/mouttaqui/AOF/raw/main/assets/img/ApexOrbitFrameworkLogo.jpg)
+![AOF](https://github.com/mouttaqui/AOF/raw/main/assets/img/ApexOrbitFrameworkLogo.png)
 # Overview
 [Home](https://github.com/mouttaqui/AOF/wiki)  
 [Quick Start](https://github.com/mouttaqui/AOF/wiki/Quick-Start)  
