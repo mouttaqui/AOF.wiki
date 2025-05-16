@@ -14,7 +14,7 @@
 > [Error Handling Framework](https://github.com/mouttaqui/AOF/wiki/Framework-Architecture-and-Layers#6-error-handling-framework)   
 
 [Trigger Execution Flow](https://github.com/mouttaqui/AOF/wiki/Trigger-Execution-Flow)  
-Scalability and Performance  
+[Scalability and Performance](https://github.com/mouttaqui/AOF/wiki/Scalability-and-Performance)  
 Security Considerations   
 Core Components In-Depth  
 Error Handling In-Depth  
