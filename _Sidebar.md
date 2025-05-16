@@ -13,7 +13,7 @@
 > [Unit of Work Layer](https://github.com/mouttaqui/AOF/wiki/Framework-Architecture-and-Layers#5-unit-of-work-layer)  
 > [Error Handling Framework](https://github.com/mouttaqui/AOF/wiki/Framework-Architecture-and-Layers#6-error-handling-framework)   
 
-Trigger Execution Flow  
+[Trigger Execution Flow](https://github.com/mouttaqui/AOF/wiki/Trigger-Execution-Flow)  
 Scalability and Performance  
 Security Considerations   
 Core Components In-Depth  
