@@ -1,12 +1,12 @@
 Setting up the Apex Orbit Framework (AOF) in your Salesforce organization involves deploying its core components and configuring the necessary custom objects and platform events for error handling. This guide assumes you are familiar with Salesforce deployment tools such as Salesforce DX (SFDX), Ant Migration Tool, or Change Sets.
 
-### Prerequisites
+# Prerequisites
 
 *   **Salesforce Org:** A Salesforce Developer Edition, Sandbox, or Enterprise Edition (or similar) org where you have administrative and deployment permissions.
 *   **Deployment Tool:** Your preferred Salesforce deployment tool (SFDX CLI is recommended for modern development).
 *   **Understanding of Apex and Salesforce Metadata:** Basic knowledge of Apex classes, triggers, custom objects, and platform events.
 
-### Components to Deploy
+# Components to Deploy
 
 The core AOF consists of the following Apex classes and metadata components that need to be deployed to your Salesforce org:
 
@@ -84,7 +84,7 @@ The core AOF consists of the following Apex classes and metadata components that
     *   `AOF_AccountDomain.cls`
     *   `AccountTrigger.trigger`
 
-### Deployment Steps (Using SFDX as an Example)
+# Deployment Steps (Using SFDX as an Example)
 
 1.  **Organize Project Structure:**
     Ensure your project directory is structured correctly for SFDX. The core classes, platform event, custom object, and event trigger should be in their respective metadata folders (e.g., `force-app/main/default/classes/`, `force-app/main/default/platformEvents/`, `force-app/main/default/objects/`, `force-app/main/default/triggers/`).
@@ -151,7 +151,7 @@ The core AOF consists of the following Apex classes and metadata components that
     sfdx project deploy start --manifest path/to/your/package.xml --target-org YourOrgAlias
     ```
 
-### Post-Deployment Configuration
+# Post-Deployment Configuration
 
 1.  **Permissions for `Error_Log__c`:**
     *   Ensure relevant user profiles or permission sets have **Create** and **Read** access to the `Error_Log__c` object and its fields. Administrators or support personnel might need **Edit** and **Delete** permissions as well.
@@ -168,7 +168,7 @@ The core AOF consists of the following Apex classes and metadata components that
     *   Verify that an `ErrorLogEvent__e` is published (can be checked via Streaming Monitor or Apex tests that publish events).
     *   Verify that a corresponding `Error_Log__c` record is created.
 
-### Using the Framework
+# Using the Framework
 
 Once deployed and configured, you can start using the AOF by:
 
