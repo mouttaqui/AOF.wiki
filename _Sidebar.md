@@ -5,6 +5,7 @@ Usage Guide and Examples
 Best Practices  
 ---
 # Framework Tour
+[Core Principles](https://github.com/mouttaqui/AOF/wiki/Core-Principles)
 Framework Architecture and Layers  
 > Trigger Handler Layer  
 > Service Layer  
