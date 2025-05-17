@@ -18,7 +18,7 @@
 [Scalability and Performance](https://github.com/mouttaqui/AOF/wiki/Scalability-and-Performance)  
 [Security Considerations](https://github.com/mouttaqui/AOF/wiki/Security-Considerations)   
 [Core Components In-Depth](https://github.com/mouttaqui/AOF/wiki/Core-Components-In%E2%80%90Depth)  
-[Error Handling In-Depth](https://github.com/mouttaqui/AOF/wiki/Error-Handling-In%E2%80%90Depth) 
+[Error Handling In-Depth](https://github.com/mouttaqui/AOF/wiki/Error-Handling-In%E2%80%90Depth)  
 [Customization and Extension](https://github.com/mouttaqui/AOF/wiki/Customization-and-Extension)  
 # Changelog/release notes
 
