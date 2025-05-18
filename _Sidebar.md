@@ -20,8 +20,8 @@
 [Core Components In-Depth](https://github.com/mouttaqui/AOF/wiki/Core-Components-In%E2%80%90Depth)  
 [Error Handling In-Depth](https://github.com/mouttaqui/AOF/wiki/Error-Handling-In%E2%80%90Depth)  
 [Customization and Extension](https://github.com/mouttaqui/AOF/wiki/Customization-and-Extension)  
-# Changelog/release notes
 
 # Other
+[Release notes](https://github.com/mouttaqui/AOF/wiki/Release-Notes)  
 [Glossary](https://github.com/mouttaqui/AOF/wiki/Glossary)  
 [Reference](https://github.com/mouttaqui/AOF/wiki/References) 
