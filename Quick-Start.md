@@ -6,6 +6,30 @@ Setting up the Apex Orbit Framework (AOF) in your Salesforce organization involv
 *   **Deployment Tool:** Your preferred Salesforce deployment tool (SFDX CLI is recommended for modern development).
 *   **Understanding of Apex and Salesforce Metadata:** Basic knowledge of Apex classes, triggers, custom objects, and platform events.
 
+# Custom Metadata Type: AOF_TriggerConfiguration__mdt
+
+## Description
+This custom metadata type provides configuration settings for the Apex Orbit Framework (AOF) trigger handler. It allows administrators to control trigger behavior without modifying code.
+
+## Fields
+
+| Field Label | API Name | Data Type | Description |
+|-------------|----------|-----------|-------------|
+| SObject API Name | SObjectApiName__c | Text(255) | API name of the SObject this configuration applies to (e.g., Account, Contact, Custom_Object__c) |
+| Active | IsActive__c | Checkbox | Controls whether triggers for this SObject are active |
+| Before Insert | BeforeInsert__c | Checkbox | Controls whether Before Insert trigger events are processed |
+| After Insert | AfterInsert__c | Checkbox | Controls whether After Insert trigger events are processed |
+| Before Update | BeforeUpdate__c | Checkbox | Controls whether Before Update trigger events are processed |
+| After Update | AfterUpdate__c | Checkbox | Controls whether After Update trigger events are processed |
+| Before Delete | BeforeDelete__c | Checkbox | Controls whether Before Delete trigger events are processed |
+| After Delete | AfterDelete__c | Checkbox | Controls whether After Delete trigger events are processed |
+| After Undelete | AfterUndelete__c | Checkbox | Controls whether After Undelete trigger events are processed |
+| Execution Order | ExecutionOrder__c | Number(18, 0) | Controls the order of execution when multiple handlers exist for the same SObject |
+| Environment | Environment__c | Text(50) | Optional field to specify which environment this configuration applies to (e.g., Production, Sandbox, Dev) |
+| Description | Description__c | Text(255) | Description of this configuration record |
+| Custom Logic | CustomLogic__c | Long Text Area(32768) | Optional field for storing JSON or other configuration data for custom logic |
+
+
 # Components to Deploy
 
 The core AOF consists of the following Apex classes and metadata components that need to be deployed to your Salesforce org:
